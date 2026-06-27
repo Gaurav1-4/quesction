@@ -71,7 +71,7 @@ export default function Home() {
         )}
 
         <div className="w-full">
-          <SolutionDisplay solution={object || {}} isLoading={isLoading} />
+          <SolutionDisplay solution={(object as any) || {}} isLoading={isLoading} />
         </div>
 
       </main>
